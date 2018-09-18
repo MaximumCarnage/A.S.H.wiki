@@ -1,4 +1,4 @@
-# Scrum Notes Template****Alex: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow?
+**Scrum Notes Template**<br>Alex: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow?
 
 Andrey: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow?
 
@@ -23,7 +23,9 @@ Stephen: What have you done since yesterday? Are there any problems standing in 
 
 
 
-# Scrum Friday September 14 Alex: What have you done since yesterday? Sound Assets Are there any problems standing in your way? Nothing What do you plan on accomplishing by tomorrow? More Sound, Organize sound library
+ **Scrum Friday September 14**
+<br>
+Alex: What have you done since yesterday? Sound Assets Are there any problems standing in your way? Nothing What do you plan on accomplishing by tomorrow? More Sound, Organize sound library
 
 Andrey: What have you done since yesterday? Finish First Person Controller, able to swap between the two perspectives Are there any problems standing in your way? Nothing What do you plan on accomplishing by tomorrow? Win/Loss Conditions, Death Cam etc
 
@@ -44,7 +46,7 @@ Rick: What have you done since yesterday? Finished Main Menu, started level Sele
 Stephen: What have you done since yesterday? Worked on AI testing using Pawn Sensing Are there any problems standing in your way? None What do you plan on accomplishing by tomorrow? Flocking behavior 
 
 
-SCRUM MONDAY SEPT.17 2018 Alex: What have you done since yesterday? Recorded SFX. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Collecting more sound effects.
+**SCRUM MONDAY SEPT.17 2018** <br>Alex: What have you done since yesterday? Recorded SFX. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Collecting more sound effects.
 
 Andrey: What have you done since yesterday? Worked on win/lose conditions/ Death cam. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Merge/ start next section.
 
