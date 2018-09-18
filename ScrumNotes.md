@@ -67,3 +67,39 @@ Rick: What have you done since yesterday? N/A. Are there any problems standing i
 Stephen: What have you done since yesterday? Some AI testing. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Finalize on AI/ Sound proximity???
 
 DICKS EVERYWHERE
+
+scrum September 18
+
+Alex:  What have you done since yesterday?gather sounds effects UI ambient alarm
+      What do you plan on accomplishing by tomorrow?getting scary sound when aliens are attacking all sounds are ready
+      nothing  in his way
+
+Andre:  What have you done since yesterday?player controller 
+      What do you plan on accomplishing by tomorrow?get fresh build improve the player controller switch from first person to top down animation fixing as well as errors
+    nothing his way 
+Dean: What have you done since yesterday? worked on enemy class base and did What do you plan on accomplishing by tomorrow? work more on enemy class? nothing in his way 
+
+Dylan:  What have you done since yesterday?fixing merges 
+        What do you plan on accomplishing by tomorrow? working on RTS setup add NPC
+       nothing in his way
+Eric :  What have you done since yesterday?assets finished 
+      What do you plan on accomplishing by tomorrow? implementing assets on the characters
+       nothing in his way
+
+Ryan:  What have you done since yesterday?What have you done since yesterday? started plan out the rooms testing scale in project What do you plan on accomplishing by tomorrow?continue on that today
+nothing in his way
+
+Rick: What have you done since yesterday?worked on level select What do you plan on accomplishing by tomorrow?finish up timers nothing is in his way
+
+Mike:  What have you done since yesterday?work on map generator got reactor tile spawning What do you plan on accomplishing by tomorrow?put in loading screen put in check reload the level 
+nothing in his way
+
+Mark:  What have you done since yesterday?work on projectile What do you plan on accomplishing by tomorrow?competed have the weapon base class nothing in his way
+
+Stephen:?
+
+
+
+
+
+
