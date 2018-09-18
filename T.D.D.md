@@ -12,7 +12,7 @@
 -WASD to move the character<br>
 -Look around using the mouse<br>
 -Right click will fire the weapon<br>
--Flashlight is attached to the rifle<br>
+-Flashlight is attached to the pistol<br>
 
 **Naming Conventions**
 https://wiki.unrealengine.com/Assets_Naming_Convention
