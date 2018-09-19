@@ -98,8 +98,36 @@ Mark:  What have you done since yesterday?work on projectile What do you plan on
 
 Stephen:?
 
+ **Scrum Wednesday September 19**
+<br>
+Alex: What have you done since yesterday? Got every sound needed. 
+ Are there any problems standing in your way?-
+ What do you plan on accomplishing by tomorrow? See what sounds to input into game
 
+Andrey: What have you done since yesterday? Debugging and fixes after merge. 
+ Are there any problems standing in your way? One problem left to debug.
+ What do you plan on accomplishing by tomorrow? Debug that one problem.
 
+Dylan: What have you done since yesterday? Helped others. Merging.
+ Are there any problems standing in your way? -
+ What do you plan on accomplishing by tomorrow? Bandboxing/Multiple select, get NPC's moving around. Whatever he said he was gonna do yesterday.
 
+Erick: What have you done since yesterday? Started animations for main character.
+ Are there any problems standing in your way? -
+ What do you plan on accomplishing by tomorrow? Animation on enemies and main character
 
+Dean: What have you done since yesterday? Finished base class for enemies, started minimap
+ Are there any problems standing in your way? -
+ What do you plan on accomplishing by tomorrow? Tweaking minimap.
 
+Ryan: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow?
+
+Mark: MIA
+
+Mike: MIA
+
+Rick: MIA
+
+Stephen: What have you done since yesterday? Added in AI for roaming and following an actor.
+ Are there any problems standing in your way? Don't know how to get them to move together.
+ What do you plan on accomplishing by tomorrow? Look into NPC AI and possibly swarming
