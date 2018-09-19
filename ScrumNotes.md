@@ -128,6 +128,6 @@ Mike: MIA
 
 Rick: MIA
 
-Stephen: What have you done since yesterday? Added in AI for roaming and following an actor.
+Stephen: What have you done since yesterday? Added in AI for roaming and following an actor to build.
  Are there any problems standing in your way? Don't know how to get them to move together.
  What do you plan on accomplishing by tomorrow? Look into NPC AI and possibly swarming
