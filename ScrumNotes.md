@@ -120,7 +120,9 @@ Dean: What have you done since yesterday? Finished base class for enemies, start
  Are there any problems standing in your way? -
  What do you plan on accomplishing by tomorrow? Tweaking minimap.
 
-Ryan: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow?
+Ryan: What have you done since yesterday? Built base template for rooms.
+ Are there any problems standing in your way? -
+ What do you plan on accomplishing by tomorrow? Finish design for each variation of rooms
 
 Mark: MIA
 
