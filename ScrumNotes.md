@@ -133,3 +133,33 @@ Rick: MIA
 Stephen: What have you done since yesterday? Added in AI for roaming and following an actor to build.
  Are there any problems standing in your way? Don't know how to get them to move together.
  What do you plan on accomplishing by tomorrow? Look into NPC AI and possibly swarming
+
+**Scrum Thursday September 20th**
+
+Alex: Did "sweet fuck all" yesterday, working with Dylan today, nothing in way. 
+
+Andrey: Struggling with problem in first person controller that he will continue working on, finished animations, improved accuracy. 
+
+Dylan: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow?
+
+Erick: Worked on blend spaces and animations, continue working on it and also animations for enemy attack.
+
+Dean: finished Mini-Map, implementing flashlight and timer now.
+
+Ryan: Developed layout for all rooms. Working on spawning doors.
+
+Mark: Finished base projectile system, working on inherited projectiles. working on range too.
+
+Mike: tweaked logic so no tiles spawn on others, life support spawns now, and med bay spawns as well. finishing up rooms with Ryan. also working with rick for map creation.
+
+Rick: did nothing yesterday. doing level select with mike, helping Andrey fix shooting. 
+
+Stephen: set up ally A.I. for NPC, sense enemies and run towards them, then return when enemies are gone.
+
+Catherine: doing cold storage models, and unwrapping and texturing.
+
+Jodie: Cloning tanks work for today.
+
+Joe: working on engine.
+
+Dave: making weapon models. 
