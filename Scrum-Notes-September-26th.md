@@ -17,3 +17,7 @@ Mike: Successfully destroyed and rebuilt map generator. Map generator is skippin
 Rick: Helped everyone out. Today, helping Erick with rooms and others pending any free time. Nothing in way.
 
 Stephen: N/A
+
+Joe: Texturing the engine today. Nothing in way.
+
+Catherine: Working on texturing chambers. Nothing in way except Robert French.
