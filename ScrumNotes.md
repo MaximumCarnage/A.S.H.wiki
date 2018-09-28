@@ -162,4 +162,26 @@ Jodie: Cloning tanks work for today.
 
 Joe: working on engine.
 
-Dave: making weapon models. 
+Dave: making weapon models.
+
+Scrum Notes September 28
+Alex: What have you done since yesterday? Scaled and sized some assets. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Texture/ design rooms.
+
+Andrey: What have you done since yesterday? Enemy Spawn portal creation. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Wave enemy system and win/ lose condition.
+
+Dylan: What have you done since yesterday? Suffered but fixed camera issue/ character spawning in lvl. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Helping alot.
+
+Erick: What have you done since yesterday? Worked on NPC inventory. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Pistorl Texture/ attach to player.
+
+Dean: What have you done since yesterday? Timer. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Texture/ design rooms.
+
+Mark: What have you done since yesterday? Finished fire particle/ damage. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? test damage / RPG particle.
+
+Mike: What have you done since yesterday? Finished map generator. Started room logic.. but andrey fucked you up so hard didn't he you boob. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Scale map/ Timer.
+
+Rick: What have you done since yesterday?  Worked character spawn/ camera. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? NPC Functionality
+
+Stephen: What have you done since yesterday? Timer system. Worked on enemy functionality/ made the generator. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Room logic/ enemy functionality.
+
+CHECK YOUR REPOSITORY BEFORE YOU WRECK OUR REPOSITORY.
+dicks everywhere
