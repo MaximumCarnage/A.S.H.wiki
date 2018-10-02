@@ -186,23 +186,25 @@ Stephen: What have you done since yesterday? Timer system. Worked on enemy funct
 CHECK YOUR REPOSITORY BEFORE YOU WRECK OUR REPOSITORY.
 dicks everywhere
 
-Scrum Notes Template
-Alex: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Added in textures in 2 rooms. Nothing stands in my way. Residual soundwork, more level work.
+20018/10/02
+Alex: What have you done since yesterday? level work with ryan Are there any problems standing in your way? no probs What do you plan on accomplishing by tomorrow? add remaining textures into game work with mark for explosions
 
-Andrey: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Worked on enemy wave spawning. 10 waves, 5 second intervals. Nothing. Today I'm going to roll this function out for final use across all maps.
+Andre: What have you done since yesterday? door fixes in logic
+ Are there any problems standing in your way? nothing
+ What do you plan on accomplishing by tomorrow? finish enemy spawning
 
-Dylan: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Last yesterday I helped everyone. Merged stuff! Nothing. NPC when not helping people.
+Dylan: What have you done since yesterday? merges,delegations Are there any problems standing in your way? notging What do you plan on accomplishing by tomorrow?keep things moving aND help others
 
-Erick: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Got pistol textures and put into first person mode. Worked with Stephen on generator room taking damage. Nothing. Going to Work through other rooms and other enemies for integration.
+Erick: What have you done since yesterday? worked on emnemy functionality Are there any problems standing in your way? nothing finish enemy functionality What do you plan on accomplishing by tomorrow? finish enemy functionality
 
-Dean: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Worked on the view timer, finished over the weekend. Nothing is in my way. Waiting for instruction. 
+Dean: What have you done since yesterday? started weapon spawning Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Worked on the view timer, finished over the weekend. Nothing is in my way. Waiting for instruction. 
 
 Ryan: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Laid out the basic textures and design for rooms, no problems, i'm going to fill in the rooms, might even throw in particle effects.
 
-Mark: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Started working on particle explosion. Nothing in my way. Going to complete explosion and add damage
+Mark: What have you done since yesterday? finished explosion effects started particle collision Are there any problems standing in your way? nothing What do you plan on accomplishing by tomorrow? working on damageStarted working on particle explosion. Nothing in my way. Going to complete explosion and add damage
 
-Mike: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Did room planning: how rooms are going to affect gameplay. Bug fixing with Andrey. Nothings in the way.
+Mike: What have you done since yesterday? started working  Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Did room planning: how rooms are going to affect gameplay. Bug fixing with Andrey. Nothings in the way.
 
-Rick: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Helped everyone on friday, resolved merge conflicts. Worked on player weapon systems. Need to further develop ammo spawning logistics. Nothing in the way.
+Rick: What have you done since yesterday? nothing Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? ammo pickups loading in map standing in way people work
 
-Stephen: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow? Worked with Erick with AI attacking generator. Developed code for special rooms taking damage and unique functions for rooms. Nothings in the way. 
+Stephen: What have you done since yesterday?updated special room blueprints Are there any problems standing in your way? nothingWhat do you plan on accomplishing by tomorrow? engine and nav room logic Nothings in the way. working onenemy attacking logic
